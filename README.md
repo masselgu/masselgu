@@ -142,19 +142,6 @@ My main interests include:
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=masselgu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=masselgu&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=masselgu&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
----
 
 ## 🤝 Connect With Me
 
@@ -176,9 +163,3 @@ I'm always interested in connecting with cybersecurity professionals, developers
 </p>
 
 ---
-
-<div align="center">
-
-### 🔐 "Stay curious. Stay secure. Keep learning."
-
-</div>
