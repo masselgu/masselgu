@@ -30,7 +30,7 @@
 
 I'm a cybersecurity-focused engineering student with a background in computer engineering and software development.
 
-I'm currently pursuing an Engineering Cycle in **Cybersecurity & Cyberdefense** at SupTech Science Informatique, while also developing my technical and problem-solving skills through the **1337 Coding School (42 Network)**.
+I'm currently pursuing an Engineering Cycle in **Cybersecurity & Cyberdefense** at SupTech Science Informatique.
 
 My main interests include:
 
