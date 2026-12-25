@@ -4,14 +4,6 @@
 
 ### Cybersecurity Engineering Student | Blue Team & Threat Detection
 
-<p>
-  <a href="https://github.com/masselgu">
-    <img src="https://komarev.com/ghpvc/?username=masselgu&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  </a>
-  <a href="https://github.com/masselgu?tab=followers">
-    <img src="https://img.shields.io/github/followers/masselgu?label=Followers&style=social" alt="GitHub followers" />
-  </a>
-</p>
 
 <p>
   <a href="https://www.linkedin.com/in/m-a-asl">
