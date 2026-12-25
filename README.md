@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 # Hi, I'm Mohamed Amine Asselgui 👋
@@ -183,4 +182,3 @@ I'm always interested in connecting with cybersecurity professionals, developers
 ### 🔐 "Stay curious. Stay secure. Keep learning."
 
 </div>
-```
