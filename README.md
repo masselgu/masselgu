@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohamed Amine Asselgui 👋
 
-### Cybersecurity Student | Aspiring SOC Analyst | Blue Team Enthusiast
+### Cybersecurity Engineering Student | Blue Team & Threat Detection
 
 <p>
   <a href="https://github.com/masselgu">
